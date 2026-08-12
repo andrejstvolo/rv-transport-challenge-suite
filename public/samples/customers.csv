@@ -1,0 +1,6 @@
+first_name,last_name,email,phone_number,birth_date,country
+Austeja,Jonaitė,austeja.jonaite@example.test,+37060000001,1991-04-12,Lithuania
+Mantas,Kazlauskas,mantas.kazlauskas@example.test,+37060000002,1988-11-03,Lithuania
+Invalid,Future,future@example.test,,2035-01-01,Lithuania
+Duplicate,Email,austeja.jonaite@example.test,,1990-08-22,Lithuania
+No,Country,nocountry@example.test,,1994-01-08,
