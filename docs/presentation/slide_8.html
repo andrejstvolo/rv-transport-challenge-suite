@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Fira+Code:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; }
+        .slide-container { 
+            width: 1280px; 
+            min-height: 720px; 
+            background-color: #F8FAFC;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+        }
+        .header {
+            padding-top: 60px;
+            padding-left: 80px;
+            padding-right: 80px;
+        }
+        .header h1 {
+            font-size: 48px;
+            font-weight: 800;
+            color: #1E293B;
+            letter-spacing: -0.5px;
+            border-left: 8px solid #6366F1;
+            padding-left: 24px;
+        }
+        .content-area {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            /* reduced top padding and gap to lower total height */
+            padding-top: 28px;
+            padding-left: 112px;
+            padding-right: 112px;
+            gap: 18px;
+        }
+        .point {
+            display: flex;
+            gap: 24px;
+            align-items: flex-start;
+        }
+        .icon-box {
+            width: 48px;
+            height: 48px;
+            background-color: #EEF2FF;
+            color: #6366F1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            flex-shrink: 0;
+        }
+        .point-content {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .point-title {
+            font-size: 24px;
+            font-weight: 600;
+            color: #1E293B;
+        }
+        .point-desc {
+            font-size: 22px;
+            color: #475569;
+            line-height: 1.5;
+        }
+        .code-block {
+            font-family: 'Fira Code', monospace;
+            background-color: #1E293B;
+            color: #E2E8F0;
+            padding: 12px 24px;
+            font-size: 20px;
+            display: inline-block;
+            margin-top: 6px;
+        }
+        .conclusion {
+            margin-top: auto;
+            margin-bottom: 40px;
+            background-color: #EEF2FF;
+            /* reduced padding to save vertical space */
+            padding: 24px;
+            text-align: center;
+            border-top: 4px solid #6366F1;
+            border-bottom: 4px solid #6366F1;
+        }
+        .conclusion p {
+            font-size: 28px;
+            font-weight: 600;
+            color: #1E293B;
+            line-height: 1.4;
+        }
+        .footer-accent {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            background: linear-gradient(90deg, #6366F1 0%, #8B5CF6 100%);
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="header">
+            <h1>Ready for reviewer handover</h1>
+        </div>
+        
+        <div class="content-area">
+            <div class="point">
+                <div class="icon-box"><i class="fab fa-github"></i></div>
+                <div class="point-content">
+                    <div class="point-title">Private source repository</div>
+                    <div class="code-block">github.com/andrejstvolo/rv-transport-challenge-suite</div>
+                </div>
+            </div>
+            
+            <div class="point">
+                <div class="icon-box"><i class="fas fa-book"></i></div>
+                <div class="point-content">
+                    <div class="point-title">Comprehensive Documentation</div>
+                    <div class="point-desc">README covers setup, architecture, assumptions, trade-offs and production next steps.</div>
+                </div>
+            </div>
+            
+            <div class="point">
+                <div class="icon-box"><i class="fas fa-play-circle"></i></div>
+                <div class="point-content">
+                    <div class="point-title">Reproducible Environment</div>
+                    <div class="point-desc">Seed data, sample CSV and validation documentation make local review reproducible from the first command.</div>
+                </div>
+            </div>
+
+            <div class="conclusion">
+                <p>A transparent engineering workflow with reviewed architecture, tests and final implementation accountability.</p>
+            </div>
+        </div>
+
+        <div class="footer-accent"></div>
+    </div>
+</body>
+</html>
